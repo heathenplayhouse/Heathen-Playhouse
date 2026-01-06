@@ -5,120 +5,155 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Heathen Playhouse</title>
     <style>
-        /* --- HEATHEAN PLAYHOUSE THEME SETTINGS --- */
+        /* --- THEME SETTINGS --- */
         :root {
-            --bg-color: #0d0d0d;       /* Very dark grey/black */
-            --text-color: #e0e0e0;     /* Off-white text */
-            --accent-color: #8a2be2;   /* Blue-violet (change this to your brand color) */
-            --button-bg: #1a1a1a;      /* Dark grey button */
-            --button-hover: #252525;   /* Slightly lighter grey on hover */
+            --bg-color: #000000;         /* Pure Black */
+            --container-width: 680px;    /* Max width for desktop */
+            --photo-size: 100px;         /* Size of profile pic */
+            
+            /* Button Styles */
+            --btn-bg: #1F1F1F;           /* Dark Grey */
+            --btn-text: #FFFFFF;         /* White */
+            --btn-border: 2px solid #333; /* Subtle border */
+            --btn-hover-bg: #FFFFFF;     /* White on hover */
+            --btn-hover-text: #000000;   /* Black text on hover */
+            --accent-color: #8a0303;     /* Deep Red (Heathen vibe) */
         }
 
         body {
-            font-family: 'Courier New', Courier, monospace; /* Tech/Edgy vibe */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg-color);
-            color: var(--text-color);
+            color: white;
             margin: 0;
-            padding: 0;
+            padding: 40px 20px;
             display: flex;
-            flex-direction: column;
-            align-items: center;
             justify-content: center;
             min-height: 100vh;
         }
 
         .container {
+            width: 100%;
+            max-width: var(--container-width);
             text-align: center;
-            max-width: 400px;
-            width: 90%;
-            padding: 20px;
-        }
-
-        .profile-img {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%; /* Makes it a circle */
-            background-color: var(--accent-color);
-            margin-bottom: 20px;
-            object-fit: cover;
-            border: 3px solid var(--accent-color);
-        }
-
-        h1 {
-            font-size: 24px;
-            margin-bottom: 10px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        p {
-            font-size: 14px;
-            margin-bottom: 30px;
-            opacity: 0.8;
-        }
-
-        .links {
             display: flex;
             flex-direction: column;
-            gap: 15px;
-            width: 100%;
+            align-items: center;
         }
 
-        .link-btn {
-            background-color: var(--button-bg);
-            color: var(--text-color);
-            padding: 15px;
-            text-decoration: none;
-            border: 1px solid var(--accent-color);
-            border-radius: 5px;
-            font-weight: bold;
-            transition: all 0.3s ease;
-            text-transform: uppercase;
+        /* --- PROFILE SECTION --- */
+        .profile-img {
+            width: var(--photo-size);
+            height: var(--photo-size);
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent-color);
+            margin-bottom: 15px;
+            background-color: #333; /* Placeholder color if img fails */
+        }
+
+        .handle {
+            font-size: 20px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
             letter-spacing: 1px;
         }
 
-        .link-btn:hover {
-            background-color: var(--accent-color);
-            color: #fff;
-            transform: scale(1.02);
-            box-shadow: 0 0 10px var(--accent-color);
+        .bio {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 30px;
+            max-width: 400px;
+            line-height: 1.5;
         }
 
-        .footer {
+        /* --- LINKS SECTION --- */
+        .links {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 16px; /* Space between buttons */
+        }
+
+        .link-btn {
+            display: block;
+            background-color: var(--btn-bg);
+            color: var(--btn-text);
+            text-decoration: none;
+            padding: 16px 20px;
+            border-radius: 50px; /* Makes it pill-shaped */
+            border: var(--btn-border);
+            font-weight: 600;
+            transition: all 0.25s ease; /* Smooth animation */
+            position: relative;
+        }
+
+        /* Hover Effect */
+        .link-btn:hover {
+            background-color: var(--btn-hover-bg);
+            color: var(--btn-hover-text);
+            transform: scale(1.02); /* Grows slightly */
+            border-color: var(--btn-hover-bg);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+        }
+
+        /* --- FOOTER / SOCIALS --- */
+        .socials {
             margin-top: 40px;
-            font-size: 12px;
-            opacity: 0.5;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .social-icon {
+            color: #888;
+            font-size: 24px;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: bold;
+        }
+
+        .social-icon:hover {
+            color: var(--accent-color);
+        }
+
+        /* Mobile specific adjustments */
+        @media (max-width: 480px) {
+            .container {
+                max-width: 100%;
+            }
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <img src="https://via.placeholder.com/150" alt="Heathen Playhouse Logo" class="profile-img">
+        <img src="https://via.placeholder.com/150/000000/FFFFFF/?text=HP" alt="Heathen Playhouse" class="profile-img">
         
-        <h1>Heathen Playhouse</h1>
-        <p>Welcome to the madness. Choose your path below.</p>
+        <h1 class="handle">@HeathenPlayhouse</h1>
+        <p class="bio">Curated chaos. Apparel, Art, and Oddities.</p>
 
         <div class="links">
-            <a href="https://google.com" target="_blank" class="link-btn">
-                Shop The Boutique
+            <a href="#" target="_blank" class="link-btn">
+                Official Website
             </a>
 
-            <a href="https://google.com" target="_blank" class="link-btn">
-                Repair Services
+            <a href="#" target="_blank" class="link-btn">
+                Latest Drop
             </a>
 
-            <a href="https://google.com" target="_blank" class="link-btn">
-                My Blog / Updates
+            <a href="#" target="_blank" class="link-btn">
+                Read the Blog
             </a>
-            
-            <a href="https://google.com" target="_blank" class="link-btn">
-                Support the Project
+
+            <a href="#" target="_blank" class="link-btn">
+                Contact / Commission
             </a>
         </div>
 
-        <div class="footer">
-            © 2026 Heathen Playhouse
+        <div class="socials">
+            <a href="#" class="social-icon">IG</a>
+            <a href="#" class="social-icon">TT</a>
+            <a href="#" class="social-icon">X</a>
         </div>
     </div>
 

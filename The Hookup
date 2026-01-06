@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heathen Playhouse</title>
+    <style>
+        /* --- HEATHEAN PLAYHOUSE THEME SETTINGS --- */
+        :root {
+            --bg-color: #0d0d0d;       /* Very dark grey/black */
+            --text-color: #e0e0e0;     /* Off-white text */
+            --accent-color: #8a2be2;   /* Blue-violet (change this to your brand color) */
+            --button-bg: #1a1a1a;      /* Dark grey button */
+            --button-hover: #252525;   /* Slightly lighter grey on hover */
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace; /* Tech/Edgy vibe */
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            padding: 20px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%; /* Makes it a circle */
+            background-color: var(--accent-color);
+            margin-bottom: 20px;
+            object-fit: cover;
+            border: 3px solid var(--accent-color);
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        p {
+            font-size: 14px;
+            margin-bottom: 30px;
+            opacity: 0.8;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+        }
+
+        .link-btn {
+            background-color: var(--button-bg);
+            color: var(--text-color);
+            padding: 15px;
+            text-decoration: none;
+            border: 1px solid var(--accent-color);
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .link-btn:hover {
+            background-color: var(--accent-color);
+            color: #fff;
+            transform: scale(1.02);
+            box-shadow: 0 0 10px var(--accent-color);
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 12px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://via.placeholder.com/150" alt="Heathen Playhouse Logo" class="profile-img">
+        
+        <h1>Heathen Playhouse</h1>
+        <p>Welcome to the madness. Choose your path below.</p>
+
+        <div class="links">
+            <a href="https://google.com" target="_blank" class="link-btn">
+                Shop The Boutique
+            </a>
+
+            <a href="https://google.com" target="_blank" class="link-btn">
+                Repair Services
+            </a>
+
+            <a href="https://google.com" target="_blank" class="link-btn">
+                My Blog / Updates
+            </a>
+            
+            <a href="https://google.com" target="_blank" class="link-btn">
+                Support the Project
+            </a>
+        </div>
+
+        <div class="footer">
+            © 2026 Heathen Playhouse
+        </div>
+    </div>
+
+</body>
+</html>
